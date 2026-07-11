@@ -1,0 +1,20 @@
+{
+  "name": "text-tower-server",
+  "version": "1.0.0",
+  "description": "Text Tower Defense game backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0",
+    "sequelize": "^6.37.0",
+    "ws": "^8.16.0"
+  }
+}

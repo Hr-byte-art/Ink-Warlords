@@ -1,0 +1,27 @@
+# 敏感文件 —— 复制 server/.env.example 为 server/.env 并填入实际值
+server/.env
+project.private.config.json
+
+# 依赖
+node_modules/
+server/node_modules/
+
+# 微信开发者工具"构建 npm"自动生成的产物
+@babel/
+miniprogram_npm/
+
+# 内部开发笔记与素材（不进公开仓库）
+CLAUDE.md
+DEVELOPMENT_SUMMARY.md
+RELEASE_CHECKLIST.md
+.trae/
+Organize-cc/
+Organize-cursor/
+Screenshot/
+
+# 编辑器 / OS
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
